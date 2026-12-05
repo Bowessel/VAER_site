@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Alleen lokaal: originele foto's en oude foto's (niet nodig op de server)
+_bronfoto/
+_oude-fotos/
+*.zip
