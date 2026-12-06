@@ -66,6 +66,19 @@ Bezoekers kunnen alleen bellen of mailen. Er is bewust geen offerte- of contactf
 
 De VAER-site linkt naar `https://sleepjesloepje.nl/`. Ook als je de site lokaal bekijkt, opent die link de live site.
 
+## Google
+
+In de zoekresultaten toont Google het favicon, de naam van de site en soms een foto.
+
+- **Favicon:** `favicon.ico` in de hoofdmap en `assets/images/logo/favicon*.png`.
+- **Naam en foto:** staan bovenaan `index.html`, in `og:image` en in de gestructureerde gegevens (`WebSite` en `LocalBusiness`). De foto is nu de homepagefoto.
+
+Na een wijziging:
+
+1. Zet de nieuwe bestanden online.
+2. Open Google Search Console (search.google.com/search-console), kies **URL-inspectie**, vul `https://vaer.nl/` in en klik op **Indexering aanvragen**. Een nieuw favicon of een nieuwe foto kan daarna nog een paar dagen tot enkele weken duren.
+3. Het blok met logo, foto's en kaart rechts in Google (of bovenaan op mobiel) komt uit het **Google Bedrijfsprofiel**, niet uit de website. Dat pas je aan op business.google.com.
+
 ## Online zetten
 
 Deze repository bevat precies wat er op de server moet: `index.html` staat in de hoofdmap en er is geen build-stap nodig. Het bestand `CNAME` bevat het domein (`vaer.nl`) en `.nojekyll` zorgt dat GitHub Pages de bestanden ongewijzigd publiceert.
