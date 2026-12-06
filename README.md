@@ -17,7 +17,7 @@ robots.txt, sitemap.xml    Voor zoekmachines
 CNAME                      Het domein (vaer.nl), voor GitHub Pages
 .nojekyll                  Laat GitHub Pages de bestanden ongewijzigd publiceren
 pages/
-  diensten.html            Woonboten, schepen, waterbouw, berging, bijzonder, partners
+  diensten.html            Schepen, waterbouw, woonboten, bijzonder, partners
   vloot.html               Tommy, Schie en Assistent met specificaties, plus hulpmaterieel
   projecten.html           Fotogalerij met filter en vergrote weergave
   over-ons.html            Geschiedenis, team en bedrijfsgegevens

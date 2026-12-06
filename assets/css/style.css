@@ -641,6 +641,32 @@ p:last-child {
   gap: 28px;
 }
 
+/* Breed scherm: 3 kaarten per rij. Valt de laatste rij niet vol,
+   dan worden die kaarten breder, zodat er geen gat overblijft. */
+@media (min-width: 1081px) {
+  .diensten {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  .dienstkaart {
+    grid-column: span 2;
+  }
+
+  .dienstkaart:nth-child(3n + 1):nth-last-child(2),
+  .dienstkaart:nth-child(3n + 1):nth-last-child(2) + .dienstkaart {
+    grid-column: span 3;
+  }
+
+  .dienstkaart:nth-child(3n + 1):last-child {
+    grid-column: 1 / -1;
+  }
+
+  .dienstkaart:nth-child(3n + 1):nth-last-child(2) .dienstkaart__foto,
+  .dienstkaart:nth-child(3n + 1):nth-last-child(2) + .dienstkaart .dienstkaart__foto {
+    aspect-ratio: 23 / 10;
+  }
+}
+
 .dienstkaart {
   position: relative;
   display: flex;

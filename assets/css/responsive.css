@@ -19,6 +19,15 @@
     grid-template-columns: repeat(2, 1fr);
   }
 
+  /* Oneven aantal kaarten: de laatste over de volle breedte */
+  .dienstkaart:nth-child(odd):last-child {
+    grid-column: 1 / -1;
+  }
+
+  .dienstkaart:nth-child(odd):last-child .dienstkaart__foto {
+    aspect-ratio: 3 / 1;
+  }
+
   .stappen {
     grid-template-columns: repeat(2, 1fr);
     row-gap: 48px;
@@ -274,6 +283,10 @@
   .diensten,
 .stappen {
     grid-template-columns: 1fr;
+  }
+
+  .dienstkaart:nth-child(odd):last-child .dienstkaart__foto {
+    aspect-ratio: 3 / 2;
   }
 
   .vinklijst {
