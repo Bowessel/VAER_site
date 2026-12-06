@@ -21,11 +21,11 @@ pages/
   vloot.html               Tommy, Schie en Assistent met specificaties, plus hulpmaterieel
   projecten.html           Fotogalerij met filter en vergrote weergave
   over-ons.html            Geschiedenis, team en bedrijfsgegevens
-  contact.html             Telefoon, e-mail en offerteformulier
+  contact.html             Bellen en mailen
 assets/
   css/style.css            Alle opmaak (kleuren en lettertypes staan bovenaan bij :root)
   css/responsive.css       Aanpassingen voor tablet en mobiel
-  js/main.js               Menu, header bij scrollen, galerij, offerteformulier
+  js/main.js               Menu, header bij scrollen, galerij
   images/logo/             VAER-logo: logo_VAER.jpeg (bron), vaer-logo.png (embleem, voor de site),
                            vaer-logo-lijn.png (alleen groen, voor donkere achtergronden), favicons
   images/foto/             Foto's van de boten en het werk (webversies, max. 1600 px breed)
@@ -40,7 +40,7 @@ _oude-fotos/              Oude foto's met de boten in hun oude kleuren (niet mee
 
 ## Vloot
 
-De drie boten staan in `pages/vloot.html`: E-tug Tommy (hybride), de Schie (zwaar werk) en de Assistent (compact). Tommy staat ook uitgelicht op de homepage, met een korte lijst kenmerken. Verandert er iets aan een boot, pas dan beide plekken aan. De homepage noemt "3 eigen boten" en "170 m³" in de cijferbalk.
+De drie boten staan in `pages/vloot.html`: E-tug Tommy (hybride), de Schie (zwaar werk) en de Assistent (compact). Tommy staat ook uitgelicht op de homepage, met een korte lijst kenmerken. Verandert er iets aan een boot, pas dan beide plekken aan. De homepage noemt "3 eigen boten" en "1700 m³" (de Schie) in de cijferbalk. Tommy heeft een duwcertificaat en sleept en duwt tot 40 meter; de generator staat op de Schie.
 
 ## Veelvoorkomende aanpassingen
 
@@ -58,9 +58,9 @@ Tommy en de Assistent zijn groen en staan alleen in hun nieuwe kleuren op de sit
 - **Niet gebruikt:** de foto's met een watermerk van MarineTraffic of VesselFinder staan wel in `_bronfoto/`, maar niet op de site.
 - **Foto's van SleepJeSloepje:** de foto's van sloepen op sleeptouw staan alleen op de SleepJeSloepje-site (in die repository in `assets/images/boten/`).
 
-## Offerteformulier
+## Contact
 
-Het formulier opent een kant-en-klare e-mail aan info@vaer.nl in het mailprogramma van de bezoeker. Voor een echte verzendknop zonder mailprogramma is een formulierdienst nodig, zoals Formspree of Netlify Forms.
+Bezoekers kunnen alleen bellen of mailen. Er is bewust geen offerte- of contactformulier. Belknoppen gebruiken `tel:+31629111652`, mailknoppen `mailto:info@vaer.nl`.
 
 ## Links naar SleepJeSloepje
 

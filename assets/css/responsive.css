@@ -82,8 +82,8 @@
   }
 
   .menu-knop__lijnen,
-  .menu-knop__lijnen::before,
-  .menu-knop__lijnen::after {
+.menu-knop__lijnen::before,
+.menu-knop__lijnen::after {
     display: block;
     width: 18px;
     height: 2px;
@@ -96,7 +96,7 @@
   }
 
   .menu-knop__lijnen::before,
-  .menu-knop__lijnen::after {
+.menu-knop__lijnen::after {
     content: "";
     position: absolute;
     left: 0;
@@ -169,17 +169,13 @@
   }
 
   .split,
-  .uitgelicht,
-  .contact {
+.uitgelicht,
+.contact {
     grid-template-columns: 1fr;
   }
 
-  .split--omgekeerd > :first-child {
-    order: 0;
-  }
-
   .split__foto,
-  .uitgelicht__foto {
+.uitgelicht__foto {
     max-width: 720px;
   }
 
@@ -276,7 +272,7 @@
   }
 
   .diensten,
-  .stappen {
+.stappen {
     grid-template-columns: 1fr;
   }
 
@@ -301,11 +297,10 @@
   }
 
   .dienst__kolommen,
-  .dienst__fotos,
-  .veld-rij,
-  .gegevens,
-  .team,
-  .materieel {
+.dienst__fotos,
+.gegevens,
+.team,
+.materieel {
     grid-template-columns: 1fr;
   }
 
@@ -336,7 +331,7 @@
   }
 
   .cta__acties,
-  .cta__acties .knop {
+.cta__acties .knop {
     width: 100%;
   }
 
@@ -380,13 +375,6 @@
     min-height: 48px;
   }
 
-  .contact__mail {
-    display: inline-flex;
-    align-items: center;
-    min-height: 44px;
-    margin-top: 12px;
-  }
-
   /* Vaste belknop onderaan het scherm */
   .belbalk {
     position: fixed;
@@ -416,8 +404,8 @@
   }
 
   *,
-  *::before,
-  *::after {
+*::before,
+*::after {
     transition: none !important;
   }
 }

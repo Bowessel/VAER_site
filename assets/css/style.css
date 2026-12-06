@@ -130,18 +130,6 @@ p:last-child {
   outline-color: var(--groen);
 }
 
-.visually-hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0 0 0 0);
-  white-space: nowrap;
-  border: 0;
-}
-
 .skip-link {
   position: absolute;
   top: -100px;
@@ -312,16 +300,6 @@ p:last-child {
   border-color: var(--groen-hover);
 }
 
-.knop--zwart {
-  color: var(--wit);
-  background: var(--inkt);
-  border-color: var(--inkt);
-}
-
-.knop--zwart:hover {
-  color: var(--groen);
-}
-
 .knop--rand-wit {
   color: var(--wit);
   background: transparent;
@@ -402,23 +380,6 @@ p:last-child {
 .sectie--donker .eyebrow::before,
 .contact__direct .eyebrow::before {
   background: var(--groen);
-}
-
-.tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.tags li {
-  padding: 5px 11px;
-  font-family: var(--mono);
-  font-size: 12.5px;
-  background: var(--papier);
-  border-radius: 999px;
 }
 
 .notitie {
@@ -592,10 +553,6 @@ p:last-child {
   grid-template-columns: 1fr 1fr;
   gap: clamp(40px, 6vw, 96px);
   align-items: center;
-}
-
-.split--omgekeerd > :first-child {
-  order: 2;
 }
 
 .split h2 {
@@ -1560,12 +1517,6 @@ p:last-child {
   border-radius: 999px;
 }
 
-.label--sjs {
-  color: var(--wit);
-  background: var(--sjs-groen);
-  border-color: var(--sjs-groen);
-}
-
 .boot h2 {
   margin-bottom: 12px;
   font-size: clamp(36px, 3.4vw, 48px);
@@ -1799,106 +1750,27 @@ p:last-child {
   color: var(--tekst-op-donker);
 }
 
-.contact__mail {
-  display: inline-block;
-  margin-top: 22px;
-  font-size: 19px;
-  font-weight: 700;
-  color: var(--wit);
-}
-
-.contact__checklist {
-  margin-top: 44px;
-}
-
-.contact__checklist h2 {
-  margin-bottom: 16px;
-  font-family: var(--font);
-  font-size: 20px;
-  text-transform: none;
-  letter-spacing: -0.01em;
-}
-
-.formulier {
+.mailkaart {
   padding: clamp(26px, 3vw, 44px);
   background: var(--papier);
   border-radius: var(--radius);
 }
 
-.formulier h2 {
+.mailkaart h2 {
   margin-bottom: 8px;
   font-size: 40px;
 }
 
-.formulier > p {
+.mailkaart .lijst-streep {
+  margin-bottom: 28px;
+}
+
+.mailkaart > p {
   margin-bottom: 28px;
   color: var(--tekst-zacht);
 }
 
-.formulier fieldset {
-  margin: 0 0 8px;
-  padding: 0;
-  border: 0;
-}
-
-.formulier legend {
-  margin-bottom: 14px;
-  padding: 0;
-  font-family: var(--mono);
-  font-size: 12.5px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--tekst-zacht);
-}
-
-.veld {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  margin-bottom: 18px;
-}
-
-.veld label {
-  font-size: 15px;
-  font-weight: 600;
-}
-
-.veld label span {
-  font-weight: 400;
-  color: var(--tekst-zacht);
-}
-
-.veld input,
-.veld select,
-.veld textarea {
-  width: 100%;
-  padding: 13px 14px;
-  font: inherit;
-  font-size: 16px;
-  color: var(--tekst);
-  background: var(--wit);
-  border: 1.5px solid #c9c6bd;
-  border-radius: var(--radius);
-}
-
-.veld input:focus,
-.veld select:focus,
-.veld textarea:focus {
-  border-color: var(--inkt);
-}
-
-.veld textarea {
-  min-height: 130px;
-  resize: vertical;
-}
-
-.veld-rij {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 16px;
-}
-
-.formulier__noot {
+.mailkaart__noot {
   margin-top: 14px;
   font-size: 14px;
   color: var(--tekst-zacht);

@@ -4,7 +4,6 @@
    2. Schaduw onder de header bij scrollen
    3. Huidig jaartal in de footer
    4. Projecten: filter en vergrote weergave (lightbox)
-   5. Offerteformulier opent een kant-en-klare e-mail
    ========================================================================== */
 
 (function () {
@@ -138,48 +137,6 @@
     // Zonder <dialog>-ondersteuning: de knoppen over de foto's doen niets, dus weg ermee.
     document.querySelectorAll(".fotoraster__knop").forEach(function (knop) {
       knop.remove();
-    });
-  }
-
-  /* ---------- 5. Offerteformulier ---------- */
-  // De site heeft (nog) geen server die formulieren verstuurt. Daarom zet dit
-  // script de ingevulde velden in een e-mail, die opent in het e-mailprogramma
-  // van de bezoeker. Wil je later een echte verzendknop, gebruik dan een dienst
-  // als Formspree of Netlify Forms en verwijder dit blok.
-
-  var formulier = document.getElementById("offerteformulier");
-
-  if (formulier) {
-    formulier.addEventListener("submit", function (e) {
-      e.preventDefault();
-      if (!formulier.reportValidity()) return;
-
-      var data = new FormData(formulier);
-      var waarde = function (naam) {
-        return (data.get(naam) || "").toString().trim() || "-";
-      };
-
-      var onderwerp = "Offerteaanvraag via website: " + waarde("soort");
-      var regels = [
-        "Naam: " + waarde("naam"),
-        "Bedrijf: " + waarde("bedrijf"),
-        "Telefoon: " + waarde("telefoon"),
-        "E-mail: " + waarde("email"),
-        "",
-        "Soort transport: " + waarde("soort"),
-        "Object: " + waarde("object"),
-        "Afmetingen (l x b x diepgang x hoogte): " + waarde("afmetingen"),
-        "Van: " + waarde("van"),
-        "Naar: " + waarde("naar"),
-        "Gewenste datum: " + waarde("datum"),
-        "",
-        waarde("bericht")
-      ];
-
-      window.location.href =
-        "mailto:info@vaer.nl" +
-        "?subject=" + encodeURIComponent(onderwerp) +
-        "&body=" + encodeURIComponent(regels.join("\n"));
     });
   }
 })();
